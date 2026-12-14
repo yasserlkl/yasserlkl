@@ -20,4 +20,4 @@ Windows · Linux CLI · macOS · TCP/IP, DNS, DHCP · VPN basics · Active Direc
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/yasser-elsayed)
+[LinkedIn](https://www.linkedin.com/in/yasser-elsayed-it)
